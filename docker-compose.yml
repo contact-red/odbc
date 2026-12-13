@@ -36,4 +36,4 @@ services:
     volumes:
       - .:/src/odbc
     working_dir: /src/odbc
-    command: sh -c 'git config --global --add safe.directory "*" && make unit-tests'
+    command: sh -c 'git config --global --add safe.directory "*" && make unit-tests BUILD_DIR=/tmp/odbc-build'

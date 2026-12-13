@@ -7,7 +7,7 @@ class val SqlSmallInt is SqlValue
   new val create(v: I16) =>
     value = v
 
-  fun string(): String iso^ =>
+  fun string(): String val =>
     value.string()
 
   fun c_data_type(): I16 => ODBCConstants.c_sshort()
