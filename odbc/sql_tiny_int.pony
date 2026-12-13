@@ -7,7 +7,7 @@ class val SqlTinyInt is SqlValue
   new val create(v: I8) =>
     value = v
 
-  fun string(): String iso^ =>
+  fun string(): String val =>
     value.string()
 
   fun c_data_type(): I16 => ODBCConstants.c_stinyint()

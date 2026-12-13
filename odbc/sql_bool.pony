@@ -11,7 +11,7 @@ class val SqlBool is SqlValue
     value = v
     _byte = if v then 1 else 0 end
 
-  fun string(): String iso^ =>
+  fun string(): String val =>
     value.string()
 
   fun c_data_type(): I16 => ODBCConstants.c_bit()

@@ -9,5 +9,5 @@ class val ColIndex
 
   fun apply(): U16 => _n
 
-  fun string(): String iso^ =>
+  fun string(): String val =>
     _n.string()
