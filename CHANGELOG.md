@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. This projec
 
 ### Fixed
 
+- Updated for latest ponyc, fix local tests ([PR #16](https://github.com/contact-red/odbc/pull/16))
 
 ### Added
 
@@ -18,7 +19,6 @@ All notable changes to this project will be documented in this file. This projec
 ### Fixed
 
 - Update for ponyc 0.74.0 ([PR #15](https://github.com/contact-red/odbc/pull/15))
-
 
 ## [0.2.0] - 2026-09-08
 
